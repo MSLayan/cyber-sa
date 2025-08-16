@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>الأمن السيبراني | المملكة العربية السعودية</title>
+  <meta name="description" content="صفحة تعريفية بالأمن السيبراني في السعودية: رؤية 2030، الهيئة الوطنية للأمن السيبراني، الضوابط الأساسية ECC، إطار CST، واستراتيجية البيانات والذكاء الاصطناعي.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f172a;        /* slate-900 */
+      --card:#111827;      /* gray-900 */
+      --muted:#94a3b8;     /* slate-400 */
+      --brand:#16a34a;     /* green-600 */
+      --brand-weak:#22c55e;/* green-500 */
+      --text:#e5e7eb;      /* gray-200 */
+      --chip:#1f2937;      /* gray-800 */
+      --link:#60a5fa;      /* blue-400 */
+      --danger:#ef4444;    /* red-500 */
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;background:linear-gradient(180deg,#0a0f1f, var(--bg));
+      font-family:"Cairo", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text); line-height:1.85;
+    }
+    header{
+      padding:48px 24px 24px; text-align:center;
+      background: radial-gradient(1200px 600px at 50% -10%, rgba(34,197,94,.15), transparent 60%);
+      border-bottom:1px solid rgba(255,255,255,.06)
+    }
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    h1{font-size:clamp(28px, 3.2vw, 40px);margin:0 0 8px;font-weight:800}
+    h2{font-size:clamp(22px, 2.6vw, 28px); margin:28px 0 8px; font-weight:800}
+    p{margin:0 0 12px}
+    .lead{color:#d1fae5;font-weight:600}
+    .grid{
+      display:grid; gap:16px; grid-template-columns:1fr;
+    }
+    @media(min-width:900px){ .grid{grid-template-columns:2fr 1fr} }
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:14px; padding:18px 18px;
+      box-shadow:0 10px 30px rgba(0,0,0,.25);
+      backdrop-filter: blur(6px);
+    }
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+    .chip{background:var(--chip); color:#cbd5e1; padding:6px 10px;border-radius:999px; font-size:13px; border:1px solid rgba(255,255,255,.06)}
+    a{color:var(--link); text-decoration:none}
+    a:hover{opacity:.9}
+    .list{padding-inline-start:20px}
+    .kbd{
+      display:inline-block; padding:2px 6px; border:1px solid rgba(255,255,255,.2);
+      border-bottom-width:3px; border-radius:6px; font-size:12px; color:#e2e8f0; background:#0b1020
+    }
+    /* Chatbot */
+    .bot{
+      position:sticky; top:16px;
+    }
+    .bot-header{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+    .bot-dot{width:10px;height:10px;border-radius:50%;background:var(--brand);box-shadow:0 0 20px var(--brand)}
+    .bot-box{display:flex;flex-direction:column;gap:10px}
+    .chat{
+      height:420px; overflow:auto; padding:14px;
+      background:#0b1224; border:1px solid rgba(255,255,255,.08); border-radius:12px;
+    }
+    .msg{margin:8px 0; display:flex; gap:8px}
+    .msg .bubble{
+      padding:10px 12px; border-radius:10px; border:1px solid rgba(255,255,255,.08);
+      max-width:85%;
+    }
+    .me .bubble{ background:#0f1b36 }
+    .ai .bubble{ background:#0e1d14; border-color:rgba(34,197,94,.25) }
+    .src{font-size:12px; color:var(--muted); margin-top:6px}
+    .row{display:flex;gap:8px;margin-top:8px}
+    .row input{
+      flex:1; padding:12px; border-radius:10px; border:1px solid rgba(255,255,255,.12);
+      background:#0b1020; color:#fff; outline:none
+    }
+    .row button{
+      padding:12px 14px; border-radius:10px; border:1px solid rgba(255,255,255,.12);
+      background:linear-gradient(180deg,var(--brand), var(--brand-weak)); color:#07110b;
+      font-weight:800; cursor:pointer
+    }
+    .row button:hover{filter:brightness(.98)}
+    footer{margin:24px 0 40px; text-align:center; color:var(--muted)}
+    .small{font-size:13px;color:var(--muted)}
+    .refs li{margin-bottom:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>الأمن السيبراني</h1>
+    <p class="lead">رؤية المملكة 2030 تُعطي الأمن السيبراني أولوية وطنية لتمكين التحول الرقمي وبناء فضاء سعودي آمن وموثوق.</p>
+    <div class="chips">
+      <span class="chip">الهيئة الوطنية للأمن السيبراني (NCA)</span>
+      <span class="chip">الضوابط الأساسية ECC</span>
+      <span class="chip">إطار تنظيم CST</span>
+      <span class="chip">سدايا & الذكاء الاصطناعي</span>
+    </div>
+  </header>
+
+  <main class="container grid">
+
+    <!-- المحتوى الرئيسي -->
+    <section class="card">
+      <h2>رؤية 2030 ودور المملكة</h2>
+      <p>
+        تستهدف المملكة بناء اقتصاد رقمي مزدهر وخدمات حكومية رقمية آمنة. لتحقيق ذلك، يقود
+        <strong>الهيئة الوطنية للأمن السيبراني</strong> وضع السياسات والأطر الوطنية وقياس الالتزام،
+        بينما تعمل <strong>سدايا</strong> على تمكين البيانات والذكاء الاصطناعي بما يدعم الابتكار الآمن،
+        وتُنظِّم <strong>هيئة الاتصالات والفضاء والتقنية (CST)</strong> جوانب الأمن للقطاع الاتصالي والرقمي.
+        <sup>[1][2][3][4]</sup>
+      </p>
+
+      <h2>الجهات والأطر الوطنية</h2>
+      <ul class="list">
+        <li><strong>NCA – الهيئة الوطنية للأمن السيبراني:</strong>
+          الجهة المختصة بالأمن السيبراني، تُصدر السياسات والأطر والضوابط وتتابع الامتثال.
+          <em>الاستراتيجية الوطنية للأمن السيبراني</em> تهدف إلى “فضاء سعودي مرن وآمن وموثوق”. <sup>[1][2]</sup>
+        </li>
+        <li><strong>الضوابط الأساسية للأمن السيبراني (ECC):</strong>
+          الحدّ الأدنى لمتطلبات الأمن لجميع الجهات المشمولة، مع دليل تنفيذ محدث يدعم التطبيق العملي. <sup>[5][6]</sup>
+        </li>
+        <li><strong>ضوابط أمن الأنظمة التشغيلية (OTCC):</strong>
+          امتداد للـ ECC لحماية أنظمة التحكم الصناعي والـ OT. <sup>[7]</sup>
+        </li>
+        <li><strong>CST – إطار تنظيم الأمن السيبراني (CRF):</strong>
+          إطار تنظيمي يرفع نضج الأمن في قطاع الاتصالات والفضاء والتقنية والجهات الخاضعة لتنظيمه. <sup>[3][8]</sup>
+        </li>
+        <li><strong>سدايا – الاستراتيجية الوطنية للبيانات والذكاء الاصطناعي:</strong>
+          تمكين الابتكار والاقتصاد المعتمد على البيانات مع حوكمة ومسؤولية تدعم الأمن والثقة. <sup>[9][10]</sup>
+        </li>
+      </ul>
+
+      <h2>لماذا هذا مهم؟</h2>
+      <p>
+        اتساع رقمنة الخدمات يتطلب ضوابط وطنية موحدة، ورفع جاهزية القطاعات، ومواءمة الأمن مع الابتكار بالبيانات والذكاء الاصطناعي.
+        هذه الأطر توحّد اللغة بين الجهات وتحدد الحد الأدنى للحماية، وتدعم أهداف رؤية 2030 في اقتصاد رقمي مزدهر. <sup>[1][2][3][9]</sup>
+      </p>
+
+      <h2>روابط رسمية سريعة</h2>
+      <ul class="list refs">
+        <li>الاستراتيجية الوطنية للأمن السيبراني (NCA) – PDF</li>
+        <li>الضوابط الأساسية ECC (نسخة محدثة) – PDF + دليل التنفيذ</li>
+        <li>ضوابط أمن الأنظمة التشغيلية OTCC</li>
+        <li>إطار CST للأمن السيبراني (CRF)</li>
+        <li>سدايا: الاستراتيجية الوطنية للبيانات والذكاء الاصطناعي</li>
+      </ul>
+      <p class="small">* الروابط والمصادر التفصيلية بأسفل الصفحة (قسم المصادر).</p>
+    </section>
+
+    <!-- الشات بوت المحدود -->
+    <aside class="card bot" aria-label="مساعد الأمن السيبراني">
+      <div class="bot-header">
+        <div class="bot-dot" aria-hidden="true"></div>
+        <h2 style="margin:0">شات الأمن السيبراني (محدود المصدر)</h2>
+      </div>
+      <div id="chat" class="chat" role="log" aria-live="polite"></div>
+      <div class="row">
+        <input id="q" type="text" placeholder="اكتب سؤالك عن الأمن السيبراني فقط… (مثال: ما هو ECC؟)" />
+        <button id="send" title="إرسال"><span class="kbd">↵ Enter</span> إرسال</button>
+      </div>
+
+      <p class="small" style="margin-top:8px">
+        هذا الشات مُقيّد للإجابة على <strong>الأمن السيبراني في السعودية</strong> فقط (NCA, ECC, OTCC, CST-CRF, سدايا).
+        أي سؤال خارج هذا النطاق سيتم رفضه تلقائياً.
+      </p>
+    </aside>
+  </main>
+
+  <section class="container card" aria-labelledby="sources">
+    <h2 id="sources">المصادر الموثوقة</h2>
+    <ol class="list refs">
+      <li>
+        الاستراتيجية الوطنية للأمن السيبراني – NCA (رؤية “فضاء سعودي مرن وآمن وموثوق”)
+        — <a href="https://nca.gov.sa/national_cybersecurity_strategy-en.pdf" target="_blank" rel="noopener">رابط رسمي</a>
+      </li>
+      <li>
+        صفحة NCA: دورها وإصداراتها (سياسات، أطر، ضوابط، أدلة)
+        — <a href="https://nca.gov.sa/en/regulatory-documents/guidelines-list/gecc/" target="_blank" rel="noopener">رابط رسمي</a>
+      </li>
+      <li>
+        إطار تنظيم الأمن السيبراني (CRF) — هيئة الاتصالات والفضاء والتقنية CST
+        — <a href="https://www.cst.gov.sa/en/regulations-and-licenses/regulations/Document-413" target="_blank" rel="noopener">رابط رسمي</a>
+      </li>
+      <li>
+        صفحة الأمن السيبراني على المنصة الوطنية الحكومية (my.gov.sa)
+        — <a href="https://my.gov.sa/en/content/cybersecurity" target="_blank" rel="noopener">رابط رسمي</a>
+      </li>
+      <li>
+        الضوابط الأساسية ECC (نسخة محدثة 2024/2025 تقريباً)
+        — <a href="https://cdn.nca.gov.sa/api/files/public/upload/86e09090-44e4-481f-bc28-355673607654_ECC--2024-EN.pdf" target="_blank" rel="noopener">رابط رسمي (PDF)</a>
+      </li>
+      <li>
+        دليل تطبيق الضوابط الأساسية ECC (دليل تنفيذي)
+        — <a href="https://cdn.nca.gov.sa/api/public/cms/files/fd4cfde4-6ffe-45d5-ac29-820e4d2e4ef0_Guide-to-Essential-Cybersecurity-Controls-%28ECC%29-Implementation.pdf" target="_blank" rel="noopener">رابط رسمي (PDF)</a>
+      </li>
+      <li>
+        ضوابط أمن الأنظمة التشغيلية (OTCC)
+        — <a href="https://nca.gov.sa/en/regulatory-documents/controls-list/otcc/" target="_blank" rel="noopener">رابط رسمي</a>
+      </li>
+      <li>
+        صفحة توضيحية لإطار CST (مرجع تعريفي)
+        — <a href="https://foresight.sa/en/frameworks/cst" target="_blank" rel="noopener">Saudi Digital</a>
+      </li>
+      <li>
+        سدايا — الاستراتيجية الوطنية للبيانات والذكاء الاصطناعي
+        — <a href="https://sdaia.gov.sa/en/SDAIA/SdaiaStrategies/Pages/NationalStrategyForDataAndAI.aspx" target="_blank" rel="noopener">رابط رسمي</a>
+      </li>
+      <li>
+        إطار تبني الذكاء الاصطناعي (سدايا) — سبتمبر 2024
+        — <a href="https://sdaia.gov.sa/en/SDAIA/about/Files/AIAdoptionFramework.pdf" target="_blank" rel="noopener">رابط رسمي (PDF)</a>
+      </li>
+    </ol>
+  </section>
+
+  <footer>
+    <p>© 2025 — صفحة توعوية غير رسمية مبنية على مصادر حكومية سعودية وروابط موثوقة.</p>
+  </footer>
+
+  <script>
+    // ===== قاعدة معرفة مُنتقاة (مصادر محددة) =====
+    // ملاحظات:
+    // 1) البوت لا يستخدم أي API خارجي. كل الإجابات من هذه القاعدة فقط.
+    // 2) لو لم يجد تطابقاً واضحاً، يرفض الإجابة ويذكّر بنطاقه المحدود.
+    const KB = [
+      {
+        id: "about_nca",
+        keywords: ["nca","الهيئة الوطنية","هيئة الأمن السيبراني","الهيئة الوطنية للأمن السيبراني"],
+        answer: `الهيئة الوطنية للأمن السيبراني (NCA) هي الجهة المختصة بالأمن السيبراني في المملكة؛ تصدر السياسات والأطر والضوابط وتتابع الامتثال على الجهات الوطنية. وتتضمن رؤيتها تحقيق “فضاء سعودي مرن وآمن وموثوق”. [المصدر 1، 2]`
+      },
+      {
+        id: "strategy",
+        keywords: ["الاستراتيجية الوطنية","استراتيجية الأمن السيبراني","national cybersecurity strategy","الاستراتيجيه"],
+        answer: `الاستراتيجية الوطنية للأمن السيبراني تحدد التوجهات والأهداف لرفع المرونة والثقة في الفضاء السيبراني السعودي ودعم التحول الرقمي. يمكنك الرجوع للوثيقة الرسمية المنشورة لدى NCA. [المصدر 1]`
+      },
+      {
+        id: "ecc",
+        keywords: ["ecc","الضوابط الأساسية","ضوابط أساسية","essential cybersecurity controls"],
+        answer: `الضوابط الأساسية للأمن السيبراني (ECC) تمثل الحد الأدنى لمتطلبات الأمن للجهات المشمولة، وتوجد نسخة محدثة ودليل تنفيذي يوضح كيفية التطبيق والمواءمة. [المصدر 5، 6]`
+      },
+      {
+        id: "otcc",
+        keywords: ["otcc","الأنظمة التشغيلية","تحكم صناعي","ics","operational technology"],
+        answer: `ضوابط أمن الأنظمة التشغيلية (OTCC) هي امتداد للـ ECC لحماية أنظمة التحكم الصناعي والـ OT من التهديدات التي قد تؤثر على سلامة واستمرارية التشغيل. [المصدر 7]`
+      },
+      {
+        id: "cst",
+        keywords: ["cst","هيئة الاتصالات","الاتصالات والفضاء والتقنية","crf","إطار تنظيمي"],
+        answer: `هيئة الاتصالات والفضاء والتقنية (CST) أصدرت إطاراً تنظيمياً للأمن السيبراني (CRF) لرفع النضج والأمن في قطاع الاتصالات والجهات الخاضعة لتنظيمها. [المصدر 3]`
+      },
+      {
+        id: "sdaia",
+        keywords: ["سدايا","sdaia","الذكاء الاصطناعي","استراتيجية البيانات والذكاء الاصطناعي","nsdai"],
+        answer: `سدايا تقود الإستراتيجية الوطنية للبيانات والذكاء الاصطناعي لتمكين الابتكار الآمن والحَوْكمة والمسؤولية، دعماً لأهداف رؤية 2030. [المصدر 9، 10]`
+      }
+    ];
+
+    const CYBER_WORDS = [
+      "سيبراني","السيبراني","أمن المعلومات","حماية","تهديد","هجوم","اختراق","ضوابط","سياسة",
+      "nca","ecc","otcc","cst","crf","سدايا","سجل","امتثال","نفاذ","هوية","تشفير","جدار","حوكمة","مخاطر"
+    ];
+
+    // ===== واجهة البوت =====
+    const chat = document.getElementById('chat');
+    const q = document.getElementById('q');
+    const send = document.getElementById('send');
+
+    function addMsg(text, who="ai"){
+      const wrap = document.createElement('div');
+      wrap.className = `msg ${who}`;
+      const bubble = document.createElement('div');
+      bubble.className = 'bubble';
+      bubble.innerText = text;
+      wrap.appendChild(bubble);
+      chat.appendChild(wrap);
+      chat.scrollTop = chat.scrollHeight;
+    }
+
+    function sourcesNote(ids){
+      return `\n\nالمصادر: ${ids.map(n=>`[${n}]`).join(' ')}`;
+    }
+
+    function searchKB(input){
+      const s = input.toLowerCase();
+      // فحص كلمات سيبرانية عامة
+      const touchesCyber = CYBER_WORDS.some(w => s.includes(w.toLowerCase()));
+      // بحث تقريبي في القاعدة
+      let best = null, score = 0;
+      for(const item of KB){
+        let sc = 0;
+        for(const k of item.keywords){ if(s.includes(k.toLowerCase())) sc += k.length; }
+        if(sc > score){ score = sc; best = item; }
+      }
+      return { touchesCyber, best };
+    }
+
+    function handle(){
+      const text = q.value.trim();
+      if(!text) return;
+      addMsg(text, "me");
+      q.value = "";
+      const { touchesCyber, best } = searchKB(text);
+
+      if(!touchesCyber && !best){
+        addMsg("⚠️ أنا بوت مخصص لأسئلة الأمن السيبراني في السعودية فقط. الرجاء طرح سؤالك ضمن هذا النطاق.");
+        return;
+      }
+      if(best){
+        // استخراج أرقام المصادر من الأقواس المربعة في الإجابة
+        const ids = (best.answer.match(/\[(.*?)\]/g)||[]).flatMap(x => x.replace(/[^\d،, ]/g,'').split(/[\s،,]+/)).filter(Boolean);
+        addMsg(best.answer.replace(/\s*\[(.*?)\]\s*/g,'' ) + (ids.length? sourcesNote(ids):""));
+      }else{
+        addMsg("سؤالك مرتبط بالأمن السيبراني، لكن لا أملك مصدرًا معتمدًا في قاعدة المعرفة للإجابة عليه حالياً. حاول أن تسأل عن: NCA، ECC، OTCC، CRF، أو سدايا.");
+      }
+    }
+
+    send.addEventListener('click', handle);
+    q.addEventListener('keydown', (e)=>{ if(e.key==="Enter") handle(); });
+
+    // رسالة ترحيب
+    addMsg("مرحباً! أنا شات الأمن السيبراني (نسخة محدودة المصدر). اسألني عن NCA، ECC، OTCC، إطار CST-CRF، أو سدايا.");
+  </script>
+</body>
+</html>
